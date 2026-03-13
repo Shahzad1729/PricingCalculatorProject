@@ -1,8 +1,8 @@
-# Wahed Pricing Page Automation – Playwright
+# Pricing Page Automation - Playwright
 
 ## Overview
 
-This repository contains automated UI tests for the ** Pricing Page**.
+This repository contains automated UI tests for the 'Pricing Page'.
 
 The objective of this project is to verify that the pricing page loads correctly and that key UI sections and elements are displayed as expected.
 
@@ -78,7 +78,7 @@ The implemented tests verify **page content and UI elements** for the following 
 
 Verifies that the navigation bar loads correctly and contains:
 
-* Wahed logo
+* Logo
 * Navigation links
 * International selector
 * "Get the App" button
@@ -111,7 +111,7 @@ Verifies:
 
 * Section title
 * Description text
-* App store badges
+* App/Android store badges
 
 ---
 
@@ -120,13 +120,13 @@ Verifies:
 Verifies:
 
 * Contact information
-* Legal links
+* Legal details
 * Social icons
 * Company details
 
 ---
 
-# Note Regarding Task 2 – Pricing Calculator Verification
+# Note Regarding Task 2 - Pricing Calculator Verification
 
 The assignment specifies verification of a **Transparent Pricing Calculator** with the following elements:
 
